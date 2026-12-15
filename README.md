@@ -3,4 +3,4 @@
 2.	Ahya Shofarudin Almufid–250605110025
 
 ## Cara Run
-Jadikan 6 file menjadi satu package/folder kemudian run file main2
+Jadikan 6 file menjadi satu package/folder Project kemudian run file main2

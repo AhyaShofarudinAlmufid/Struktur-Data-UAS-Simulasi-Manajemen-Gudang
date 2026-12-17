@@ -97,4 +97,4 @@ java Project.main2
 ```
 
 ### Melalui IDE
-Buka folder proyek di IDE Java (seperti NetBeans, IntelliJ IDEA, atau VS Code), pastikan struktur package `Project` terbaca, lalu jalankan file `main2.java`.
+Buka folder proyek di IDE Java (seperti NetBeans, IntelliJ IDEA, atau VS Code), pastikan seluruh 6 file berada dalam satu folder package `Project`, lalu jalankan file `main2.java`.
